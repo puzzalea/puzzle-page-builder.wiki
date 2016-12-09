@@ -1,4 +1,4 @@
-Puzzle Page Builder
+### Contents
 
 1. [[Home]] - Introduction
 1. User documentation
