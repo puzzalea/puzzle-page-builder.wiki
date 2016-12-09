@@ -4,8 +4,7 @@
 1. User documentation
     1. [[Getting started]]
     1. [[How to build a page]]
-        1. How sections work
-        1. Types of sections
+        1. [Types of sections](/puzzalea/puzzle-page-builder/wiki/how-to-build-a-page#types-of-sections)
 1. Developer documentation
     1. [[Setting up puzzle_config]]
     1. [[General settings]]
