@@ -1,0 +1,36 @@
+Puzzle Page Builder provides sections for building page content and layout. Once you have chosen the "Page Builder" template from your templates dropdown, the normal WordPress editor will disappear, and you will have a new Page Builder section. Click the plus button to choose a section to add.
+
+The [types of sections](#types-of-sections) that come bundled with the plugin are:
+
+- [Carousel](#carousel)
+- [One Column](#one-two-and-three-column)
+- [Two Column](#one-two-and-three-column)
+- [Three Column](#one-two-and-three-column)
+- [Features](#features)
+- [Team Members](#team-members)
+- [Accordions](#accordions)
+- [Call to Action](#call-to-action)
+
+When you choose a type of section to add to the page, that section will appear in the Page Builder section. Click the arrows in the upper right to expand and collapse the editable regions; to expand/collapse all editable regions in a section, click the double arrow in the upper right. You can delete a section by clicking the X in the upper right.
+
+Most sections have options to set the title, the section ID, top and bottom padding, text color scheme (light or dark text), background color, background image, if you'd like to overlay the background color on the background image, and a field for the main content. Larger fields can be opened in a WordPress Editor lightbox by clicking "Open Editor" next to the field.
+
+Sections can have regions within them of editable content. Some sections allow you to add an unlimited number of regions such as the Carousel (to add slides) and Team Members (to add more people).
+
+Sections as well as their regions can be reordered by dragging and dropping (but regions cannot be dragged and dropped into a different section).
+
+## Types of Sections
+
+### Carousel
+
+The carousel displays rotating slides. You can add as many slides as you'd like and set the backgrounds and content for each slide. Other options for carousels are setting the carousel speed for how quickly the slides rotate, whether or not to display arrows, and whether or not to display slide pagination.
+
+### One, Two, and Three Column
+
+### Features
+
+### Team Members
+
+### Accordions
+
+### Call to Action
