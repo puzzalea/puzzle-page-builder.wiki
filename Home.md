@@ -2,6 +2,8 @@
 
 Puzzle Page Builder is a flexible WordPress page builder plugin. Users can add text, images, accordions, icons, carousels, and more using the intuitive interface, and can divide their content into sections.
 
+![Puzzle Page Builder banner](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/carousel-frontend.jpg)
+
 ## User Advantages
 
 - Variety of sections, including carousels, accordions, features with icons, and team members
