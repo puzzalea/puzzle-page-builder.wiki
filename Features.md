@@ -12,3 +12,6 @@ Features have two layout options: columns and rows.
 ![Form for editing features](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/features-editor.jpg)
 
 #### Icon library
+
+![Icon library popup](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/features-icon-library.jpg)
+![Example of searching for heart icons in the icon library](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/features-icon-library-search.jpg)
