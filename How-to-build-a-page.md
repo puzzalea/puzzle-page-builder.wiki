@@ -69,8 +69,34 @@ The one, two, and three column sections are simple sections with a static number
 
 ### Features
 
+Features contain small snippets of content with large icons. Available icons come from [Font Awesome](http://fontawesome.io/) and the [Elegant Icon Font](https://www.elegantthemes.com/blog/resources/elegant-icon-font). Puzzle Page Builder makes it easy to find relevant icons through the searchable icon library interface.
+
+Features have two layout options: columns and rows.
+
+#### Features example
+
+#### Icon library
+
+***
+
 ### Team Members
+
+The Team Members section provides relevant fields for creating team member details, including a picture, name, title, bio, and social media links. Like the Features section, the Team Members section has options to display people in columns or rows.
+
+#### Team Members example
+
+***
 
 ### Accordions
 
+Accordions contain any number of collapsable content.
+
+#### Accordions example
+
+***
+
 ### Call to Action
+
+The Call to Action section allows you to display content alongside a large button.
+
+#### Call to Action example
