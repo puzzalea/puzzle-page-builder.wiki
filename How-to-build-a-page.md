@@ -4,14 +4,14 @@ Puzzle Page Builder provides sections for building page content and layout. Once
 
 The [types of sections](#types-of-sections) that come bundled with the plugin are:
 
-- [Carousel](#carousel)
-- [One Column](#one-two-and-three-column)
-- [Two Column](#one-two-and-three-column)
-- [Three Column](#one-two-and-three-column)
-- [Features](#features)
-- [Team Members](#team-members)
-- [Accordions](#accordions)
-- [Call to Action](#call-to-action)
+- [[Carousel]]
+- [One Column](/puzzalea/puzzle-page-builder/wiki/One,-Two,-and-Three-Column)
+- [Two Column](/puzzalea/puzzle-page-builder/wiki/One,-Two,-and-Three-Column)
+- [Three Column](/puzzalea/puzzle-page-builder/wiki/One,-Two,-and-Three-Column)
+- [[Features]]
+- [[Team Members]]
+- [[Accordions]]
+- [[Call to Action]]
 
 When you choose a type of section to add to the page, that section will appear in the Page Builder section.
 
@@ -29,79 +29,3 @@ Sections as well as their regions can be reordered by dragging and dropping (but
 
 ![Reordering sections](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/reorder-sections.jpg)
 ![Reordering columns](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/reorder-columns.jpg)
-
-***
-
-## Types of Sections
-
-### Carousel
-
-The carousel displays rotating slides. You can add as many slides as you'd like and set the backgrounds and content for each slide. Other options for carousels are setting the carousel speed for how quickly the slides rotate, whether or not to display arrows, and whether or not to display slide pagination.
-
-#### Carousel example
-
-![Carousel slide 1](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/carousel-frontend.jpg)
-![Carousel slide 2](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/carousel-frontend2.jpg)
-![Carousel slide 3](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/carousel-frontend3.jpg)
-![Form for creating a carousel](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/carousel-editor.jpg)
-
-***
-
-### One, Two, and Three Column
-
-The one, two, and three column sections are simple sections with a static number of columns. The content in these sections have the full range of customization from the WordPress editor. Two and three column sections also have adjustable column widths.
-
-#### One column example
-
-![One column section example](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/one-column-frontend.jpg)
-![Form for creating a one column section](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/one-column-editor.jpg)
-
-***
-
-#### Two column example
-
-![Two column section example](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/two-columns-frontend.jpg)
-![Form for creating a two column section](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/two-column-editor.jpg)
-
-***
-
-#### Three column example
-
-![Three column section example](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/three-columns-frontend.jpg)
-![Form for creating a three column section](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/three-column-editor.jpg)
-
-***
-
-### Features
-
-Features contain small snippets of content with large icons. Available icons come from [Font Awesome](http://fontawesome.io/) and the [Elegant Icon Font](https://www.elegantthemes.com/blog/resources/elegant-icon-font). Puzzle Page Builder makes it easy to find relevant icons through the searchable icon library interface.
-
-Features have two layout options: columns and rows.
-
-#### Features example
-
-#### Icon library
-
-***
-
-### Team Members
-
-The Team Members section provides relevant fields for creating team member details, including a picture, name, title, bio, and social media links. Like the Features section, the Team Members section has options to display people in columns or rows.
-
-#### Team Members example
-
-***
-
-### Accordions
-
-Accordions contain any number of collapsable content.
-
-#### Accordions example
-
-***
-
-### Call to Action
-
-The Call to Action section allows you to display content alongside a large button.
-
-#### Call to Action example
