@@ -1,0 +1,1 @@
+The Puzzle Page Builder plugin was built in such a way to make it easy to create, edit, and remove sections according to your site's needs.
