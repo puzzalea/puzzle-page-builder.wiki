@@ -2,7 +2,7 @@ Puzzle Page Builder provides sections for building page content and layout. Once
 
 ![Add a Section popup with different sections to choose from](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/add-a-section.jpg)
 
-The [types of sections](#types-of-sections) that come bundled with the plugin are:
+The types of sections that come bundled with the plugin are:
 
 - [[Carousel]]
 - [One Column](/puzzalea/puzzle-page-builder/wiki/One,-Two,-and-Three-Column)
