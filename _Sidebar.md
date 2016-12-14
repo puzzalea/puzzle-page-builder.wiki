@@ -11,7 +11,7 @@
         1. [[Team Members]]
         1. [[Accordions]]
         1. [[Call to Action]]
-1. Developer documentation
+1. [[Developer documentation]]
     1. [[Setting up puzzle_config]]
     1. [[General settings]]
     1. [[Creating and modifying colors]]
