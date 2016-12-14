@@ -8,4 +8,4 @@ The Team Members section provides relevant fields for creating team member detai
 
 #### Editor view
 
-![Form for editing team member content](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/three-column-editor.jpg)
+![Form for editing team member content](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/team-members-editor.jpg)
