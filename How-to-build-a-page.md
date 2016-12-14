@@ -13,7 +13,13 @@ The [types of sections](#types-of-sections) that come bundled with the plugin ar
 - [Accordions](#accordions)
 - [Call to Action](#call-to-action)
 
-When you choose a type of section to add to the page, that section will appear in the Page Builder section. Click the arrows in the upper right to expand and collapse the editable regions; to expand/collapse all editable regions in a section, click the double arrow in the upper right. You can delete a section by clicking the X in the upper right.
+When you choose a type of section to add to the page, that section will appear in the Page Builder section.
+
+![One column section](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/one-column-collapsed.jpg)
+
+Click the arrows in the upper right to expand and collapse the editable regions; to expand/collapse all editable regions in a section, click the double arrow in the upper right. You can delete a section by clicking the X in the upper right.
+
+![Expanded one column section](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/one-column-expanded-blank.jpg)
 
 Most sections have options to set the title, the section ID, top and bottom padding, text color scheme (light or dark text), background color, background image, if you'd like to overlay the background color on the background image, and a field for the main content. Larger fields can be opened in a WordPress Editor lightbox by clicking "Open Editor" next to the field.
 
