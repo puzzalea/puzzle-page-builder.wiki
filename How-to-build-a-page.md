@@ -27,6 +27,8 @@ The carousel displays rotating slides. You can add as many slides as you'd like 
 
 ### One, Two, and Three Column
 
+The one, two, and three column sections are simple sections with a static number of columns. The content in these sections have the full range of customization from the WordPress editor. Two and three column sections also have adjustable column widths.
+
 ### Features
 
 ### Team Members
