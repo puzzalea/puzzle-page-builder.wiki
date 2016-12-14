@@ -1,5 +1,7 @@
 Puzzle Page Builder provides sections for building page content and layout. Once you have chosen the "Page Builder" template from your templates dropdown, the normal WordPress editor will disappear, and you will have a new Page Builder editor. Click the plus button to choose a section to add.
 
+![Add a Section popup with different sections to choose from](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/add-a-section.jpg)
+
 The [types of sections](#types-of-sections) that come bundled with the plugin are:
 
 - [Carousel](#carousel)
