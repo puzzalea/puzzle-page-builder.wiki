@@ -21,7 +21,7 @@ Click the arrows in the upper right to expand and collapse the editable regions;
 
 ![Expanded one column section](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/one-column-expanded-blank.jpg)
 
-Most sections have options to set the title, the section ID, top and bottom padding, text color scheme (light or dark text), background color, background image, if you'd like to overlay the background color on the background image, and a field for the main content. Larger fields can be opened in a WordPress Editor lightbox by clicking "Open Editor" next to the field.
+Most sections have options to set the headline, the section ID, top and bottom padding, text color scheme (light or dark text), background image, background color, if you'd like to overlay the background color on the background image, and a field for the main content. Larger fields can be opened in a WordPress Editor lightbox by clicking "Open Editor" next to the field.
 
 Sections can have regions within them of editable content. Some sections allow you to add an unlimited number of regions such as the Carousel (to add slides) and Team Members (to add more people).
 
