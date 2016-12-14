@@ -23,9 +23,14 @@ Click the arrows in the upper right to expand and collapse the editable regions;
 
 Most sections have options to set the headline, the section ID, top and bottom padding, text color scheme (light or dark text), background image, background color, if you'd like to overlay the background color on the background image, and a field for the main content. Larger fields can be opened in a WordPress Editor lightbox by clicking "Open Editor" next to the field.
 
-Sections can have regions within them of editable content. Some sections allow you to add an unlimited number of regions such as the Carousel (to add slides) and Team Members (to add more people).
+Sections can have regions within them of editable content. Some sections allow you to add an unlimited number of regions such as the Carousel (to add slides) and Team Members (to add people).
 
 Sections as well as their regions can be reordered by dragging and dropping (but regions cannot be dragged and dropped into a different section).
+
+![Reordering sections](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/reorder-sections.jpg)
+![Reordering columns](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/reorder-columns.jpg)
+
+***
 
 ## Types of Sections
 
