@@ -40,6 +40,8 @@ The carousel displays rotating slides. You can add as many slides as you'd like 
 ![Carousel slide 3](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/carousel-frontend3.jpg)
 ![Form for creating a carousel](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/carousel-editor.jpg)
 
+***
+
 ### One, Two, and Three Column
 
 The one, two, and three column sections are simple sections with a static number of columns. The content in these sections have the full range of customization from the WordPress editor. Two and three column sections also have adjustable column widths.
@@ -63,6 +65,7 @@ The one, two, and three column sections are simple sections with a static number
 ![Three column section example](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/three-columns-frontend.jpg)
 ![Form for creating a three column section](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/three-column-editor.jpg)
 
+***
 
 ### Features
 
