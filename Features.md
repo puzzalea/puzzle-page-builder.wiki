@@ -7,7 +7,7 @@ Features have two layout options: columns and rows.
 ![Features in columns example](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/features-columns-frontend.jpg)
 ![Features in rows example](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/features-rows-frontend.jpg)
 
-#### Editor
+#### Editor view
 
 ![Form for editing features](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/features-editor.jpg)
 
