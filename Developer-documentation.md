@@ -1,1 +1,3 @@
 The Puzzle Page Builder plugin was built in such a way to make it easy to create, edit, and remove sections according to your site's needs.
+
+To begin, first you will need to add configuration settings to your theme. Then you can adjust general settings, colors, sections, fields, and icons. If you create new sections or would like to alter the markup of current sections, you will also need to add frontend templates.
