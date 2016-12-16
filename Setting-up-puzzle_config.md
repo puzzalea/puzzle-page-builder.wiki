@@ -157,7 +157,7 @@ function puzzle_modify_puzzle_icon_libraries($libraries) {
     $libraries->set_choice_none(false);
     
     /* Add new libraries */
-    // foreach (glob(get_stylesheet_directory() . '/theme/icon_libraries/*.php') as $filename) {
+    // foreach (glob(get_stylesheet_directory() . '/includes/icon_libraries/*.php') as $filename) {
     //     include $filename;
     // }
 }
@@ -170,7 +170,7 @@ function puzzle_modify_puzzle_fields($f) {
     //     ->remove_option('gray');
     
     /* Add new fields */
-    // foreach (glob(get_stylesheet_directory() . '/theme/fields/*.php') as $filename) {
+    // foreach (glob(get_stylesheet_directory() . '/includes/fields/*.php') as $filename) {
     //     include $filename;
     // }
 }
@@ -196,7 +196,7 @@ function puzzle_modify_puzzle_sections($puzzle_sections, $f) {
     // $puzzle_sections->keep_sections(array('one-column', 'two-column'));
     
     /* Add new sections */
-    // foreach (glob(get_stylesheet_directory() . '/theme/sections/*.php') as $filename) {
+    // foreach (glob(get_stylesheet_directory() . '/includes/sections/*.php') as $filename) {
     //     include $filename;
     // }
 }
