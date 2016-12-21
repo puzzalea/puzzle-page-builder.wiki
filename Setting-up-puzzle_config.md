@@ -109,12 +109,12 @@ function puzzle_modify_puzzle_colors($colors) {
     //     ->set_text_color_scheme('dark');
     
     /* Add new colors */
-    // $accent = new PuzzleColor;
-    // $accent->set_name('Accent Color')
-    //     ->set_id('accent')
-    //     ->set_color('#f00')
-    //     ->set_text_color_scheme('light');
-    //
+    // $accent = new PuzzleColor(array(
+    //     'name'              => __('Accent Color'),
+    //     'id'                => 'accent',
+    //     'color'             => '#f00',
+    //     'text_color_scheme' => 'light'
+    // ));
     // $colors->add_theme_color($accent);
     
     /* Edit text colors */
