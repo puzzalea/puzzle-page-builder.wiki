@@ -10,3 +10,113 @@ add_action('ppb_modify_sections', 'puzzle_modify_puzzle_sections', 10, 2);
 ```
 
 `$puzzle_sections` is a PuzzleSections object which contains many PuzzleSection objects, and `$f` is a PuzzleFields object which contains many PuzzleField objects (these are used to generate the fields in a section).
+
+## Creating a PuzzleSection
+
+You can create a PuzzleSection directly inside your hook, but if you are creating multiple sections, this can quickly become long. In this example, we will `include` code from inside the hook.
+
+Add this inside your hook, where "includes/sections/" is a path to a directory of your sections.
+
+```php
+foreach (glob(get_stylesheet_directory() . '/theme/sections/*.php') as $filename) {
+    include $filename;
+}
+```
+
+Create a file in your "includes/sections/" directory and name it whatever you like (perhaps the section name).
+
+### PuzzleSection properties
+
+PuzzleSection objects have many attributes and methods.
+
+Properties | | |
+--- | --- | ---
+`name` | string | the user-friendly name of the section
+`single_name` | string | the user-friendly name of a single column in the section
+`columns_num` | integer | the number of columns. Either set a positive integer to have a fixed number of columns, set to 0 (zero) to have no columns, or set to -1 to allow the user to add unlimited columns (like Features or Accordions).
+`admin_column_width` | integer | the width of the columns in the page builder, in the context of a 12 column grid. This can be set to 3 (1/4 width), 4 (1/3 width), 6 (half width), or 12 (full width). By default, this is set to 12.
+`order` | integer | the order in which this section will appear in the page builder relative to other sections
+`column_fields` | array | PuzzleField objects, needed for admin column fields and front-end markup
+`option_fields` | array | PuzzleField objects for the option fields. Setting this variable is optional. Use if a section needs general options, such as a headline, main content, top and bottom padding, etc.
+
+### Examples
+
+For example, this is how the [[One Column]] section is constructed. It uses premade PuzzleFields to construct the column and option sections.
+
+```php
+$one_column = new PuzzleSection(array(
+    'name'          => __('One Column', 'puzzle-page-builder'),
+    'single_name'   => __('Column', 'puzzle-page-builder'),
+    'columns_num'   => 1,
+    'order'         => 10,
+    'column_fields' => array(
+        $f->field('content')->set_rows(10)
+    ),
+    'option_fields' => array(
+        $f->field('headline')->set_width(6),
+        $f->field('id')->set_width(6),
+        $f->field('padding_top')->set_width(4),
+        $f->field('padding_bottom')->set_width(4),
+        $f->field('text_color_scheme')->set_width(4),
+        $f->field('background_image')->set_width(6),
+        $f->field('background_color')->set_width(6),
+        $f->field('overlay')
+    )
+));
+
+$puzzle_sections->add_section($one_column);
+```
+
+Here is how the [[Features]] section is constructed. In this example, you can see that you can create a new PuzzleField on the fly; it does not need to come from `$f` (the PuzzleFields object).
+
+```php
+$features = new PuzzleSection(array(
+    'name'                  => __('Features', 'puzzle-page-builder'),
+    'single_name'           => __('Feature', 'puzzle-page-builder'),
+    'columns_num'           => -1,
+    'admin_column_width'    => 4,
+    'order'                 => 40,
+    'column_fields'         => array(
+        $f->field('icon'),
+        $f->field('subhead'),
+        $f->field('content'),
+        $f->field('button_text'),
+        $f->field('button_link'),
+        $f->field('open_link_in_new_tab'),
+        new PuzzleField(array(
+            'name'          => __('Make icon into a link', 'puzzle-page-builder'),
+            'id'            => 'icon_link',
+            'input_type'    =>'checkbox'
+        ))
+    ),
+    'option_fields'         => array(
+        $f->field('headline')->set_width(6),
+        $f->field('id')->set_width(6),
+        $f->field('layout')->set_width(3),
+        $f->field('padding_top')->set_width(3),
+        $f->field('padding_bottom')->set_width(3),
+        $f->field('text_color_scheme')->set_width(3),
+        $f->field('background_image')->set_width(6),
+        $f->field('background_color')->set_width(6),
+        $f->field('overlay'),
+        new PuzzleField(array(
+            'name'          => __('Icon Color', 'puzzle-page-builder'),
+            'id'            => 'icon_color',
+            'input_type'    => 'select',
+            'options'       => array_merge(
+                $puzzle_colors->theme_colors_for_dropdown(),
+                array(
+                    'text-color'        => 'Text Color',
+                    'headline-color'    => 'Headline Color'
+                )
+            ),
+            'width'         => 4
+        )),
+        $f->field('button_color')->set_width(4),
+        $f->field('button_style')->set_width(4),
+        $f->field('main_content')
+    )
+));
+
+$puzzle_sections->add_section($features);
+```
