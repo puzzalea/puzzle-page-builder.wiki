@@ -41,7 +41,7 @@ Properties | | |
 
 ### Examples
 
-For example, this is how the [[One Column]] section is constructed. It uses premade PuzzleFields to construct the column and option sections.
+For example, this is how the [One Column](/puzzalea/puzzle-page-builder/wiki/One%2C-Two%2C-and-Three-Column) section is constructed. It uses premade PuzzleFields to construct the column and option sections. The widths of fields are set while constructing the PuzzleSection so they fit nicely in the page builder interface.
 
 ```php
 $one_column = new PuzzleSection(array(
