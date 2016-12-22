@@ -23,18 +23,11 @@ Then create `puzzle_config.php` in your `includes` directory. This example is co
 /* General settings */
 function puzzle_modify_settings($settings) {
     /*
-     * Set if button formats are available in the formats dropdown in the
-     * WYSIWYG editor.
-     * Default is true, button formats are available.
-     */
-    $settings->set_button_formats(true);
-    
-    /*
      * Choose which post types the page builder is available for.
      * Takes an array of post types.
      * Default is array('page'), the page builder is only available for pages.
      */
-    $settings->set_page_builder_post_types(array('page'));
+    a
     
     /*
      * Alter how sections appear on the page on the frontend.
@@ -79,6 +72,13 @@ function puzzle_modify_settings($settings) {
     $settings->set_icon_library(true);
     
     /*
+     * Set if button formats are available in the formats dropdown in the
+     * WYSIWYG editor.
+     * Default is true, button formats are available.
+     */
+    $settings->set_button_formats(true);
+    
+    /*
      * Set section and column spacing
      */
     $settings->set_spacing(array(
@@ -94,19 +94,22 @@ add_action('ppb_modify_settings', 'puzzle_modify_settings');
  * Color modifications
  *
  * Default colors that come bundled with the Puzzle Page Builder plugin:
- * - Primary Color - id: primary, color: #3b54a5, text color scheme: light
- * - Secondary Color - id: secondary, color: #2cb799, text color scheme: light
- * - White - id: white, color: #fff, text color scheme: dark
- * - Light Gray - id: light-gray, color: #eee, text color scheme: dark
- * - Medium Gray - id: medium-gray, color: #aaa, text color scheme: light
- * - Dark Gray - id: dark-gray, color: #444, text color scheme: light
- * - Black - id: black, color: #000, text color scheme: light
+ * - Primary Color - id: primary, color: #3b54a5, text color scheme: light, order: 0
+ * - Secondary Color - id: secondary, color: #2cb799, text color scheme: light, order: 10
+ * - White - id: white, color: #fff, text color scheme: dark, order: 20
+ * - Light Gray - id: light-gray, color: #eee, text color scheme: dark, order: 30
+ * - Medium Gray - id: medium-gray, color: #aaa, text color scheme: light, order: 40
+ * - Dark Gray - id: dark-gray, color: #444, text color scheme: light, order: 50
+ * - Black - id: black, color: #000, text color scheme: light, order: 60
  */
 function puzzle_modify_puzzle_colors($colors) {
     /* Edit existing theme colors */
     // $colors->theme_color('primary')->set_color('#f6a4cd')
     //     ->set_name('Pink')
     //     ->set_text_color_scheme('dark');
+    
+    /* Remove existing theme colors */
+    // $colors->remove_theme_color('dark-gray');
     
     /* Add new colors */
     // $accent = new PuzzleColor(array(
@@ -157,7 +160,7 @@ function puzzle_modify_puzzle_icon_libraries($libraries) {
     $libraries->set_choice_none(false);
     
     /* Add new libraries */
-    // foreach (glob(get_stylesheet_directory() . '/includes/icon_libraries/*.php') as $filename) {
+    // foreach (glob(get_stylesheet_directory() . '/theme/icon_libraries/*.php') as $filename) {
     //     include $filename;
     // }
 }
@@ -170,7 +173,7 @@ function puzzle_modify_puzzle_fields($f) {
     //     ->remove_option('gray');
     
     /* Add new fields */
-    // foreach (glob(get_stylesheet_directory() . '/includes/fields/*.php') as $filename) {
+    // foreach (glob(get_stylesheet_directory() . '/theme/fields/*.php') as $filename) {
     //     include $filename;
     // }
 }
@@ -196,7 +199,7 @@ function puzzle_modify_puzzle_sections($puzzle_sections, $f) {
     // $puzzle_sections->keep_sections(array('one-column', 'two-column'));
     
     /* Add new sections */
-    // foreach (glob(get_stylesheet_directory() . '/includes/sections/*.php') as $filename) {
+    // foreach (glob(get_stylesheet_directory() . '/theme/sections/*.php') as $filename) {
     //     include $filename;
     // }
 }
