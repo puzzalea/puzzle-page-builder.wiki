@@ -108,10 +108,39 @@ set_text_color($id, $hex) | set a text color | **$id** - string, **$hex** - stri
 set_text_colors($new_text_colors) | sets multiple text colors | **$new_text_colors** - array where the keys are the text color IDs and the values are the hex colors | null
 text_colors() | returns the text colors | | array
 
-### Examples
+### Link colors
+
+Link colors are similar to text colors in that they are also an array of key-value pairs. By default, these are:
+
+```php
+array(
+    'link_dark'         => '#3b54a5', // Default primary color
+    'link_dark_hover'   => '#2cb799', // Default secondary color
+    'link_light'        => '#fff',
+    'link_light_hover'  => 'rgba(255, 255, 255, 0.75)'
+);
+```
+
+The developer can only update existing values in this array; they cannot add, change, or remove keys.
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+set_link_color($id, $hex) | set a link color | **$id** - string, **$hex** - string | null
+set_link_colors($new_text_colors) | sets multiple link colors | **$new_text_colors** - array where the keys are the link color IDs and the values are the hex colors | null
+link_colors() | returns the link colors | | array
+
+## Examples
 
 ```php
 function puzzle_modify_puzzle_colors($colors) {
+    /* Edit existing theme colors */
+    $colors->theme_color('primary')->set_color('#f6a4cd')
+        ->set_name('Pink')
+        ->set_text_color_scheme('dark');
+
+    /* Remove existing theme colors */
+    $colors->remove_theme_color('dark-gray');
+
     /* Add a new color */
     $accent = new PuzzleColor(array(
         'name'              => __('Accent Color'),
@@ -120,6 +149,52 @@ function puzzle_modify_puzzle_colors($colors) {
         'text_color_scheme' => 'light'
     ));
     $colors->add_theme_color($accent);
+
+    /* Replace theme colors */
+
+    $blue = new PuzzleColor(array(
+        'name'              => 'Blue',
+        'id'                => 'blue',
+        'color'             => '#6e90ca',
+        'text_color_scheme' => 'light',
+        'order'             => 0
+    ));
+    
+    $orange = new PuzzleColor(array(
+        'name'              => 'Orange',
+        'id'                => 'orange',
+        'color'             => '#f2af56',
+        'text_color_scheme' => 'light',
+        'order'             => 1
+    ));
+    
+    $light_blue = new PuzzleColor(array(
+        'name'              => 'Light Blue',
+        'id'                => 'light-blue',
+        'color'             => '#e5edf9',
+        'text_color_scheme' => 'dark',
+        'order'             => 2
+    ));
+
+    $colors->replace_theme_colors(array(
+        $blue, $orange, $light_blue, $white
+    ));
+
+    /* Edit text colors */
+    $colors->set_text_colors(array(
+        'headline_dark'     => '#333',
+        'text_dark'         => '#555',
+        'headline_light'    => '#fff',
+        'text_light'        => '#fff'
+    ));
+    
+    /* Edit link colors */
+    $colors->set_link_colors(array(
+        'link_dark'         => '#3b54a5',
+        'link_dark_hover'   => '#2cb799',
+        'link_light'        => '#fff',
+        'link_light_hover'  => 'rgba(255, 255, 255, 0.75)'
+    ));
 }
 add_action('ppb_modify_colors', 'puzzle_modify_puzzle_colors');
 ```
