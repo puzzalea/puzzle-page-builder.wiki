@@ -82,7 +82,7 @@ theme_color($id) | Returns a theme color by its ID | | PuzzleColor object
 add_theme_colors($new_colors) | Adds an array of theme colors | **$new_colors** - an array of PuzzleColor objects | null
 theme_colors() | Returns the theme colors | | array of PuzzleColor objects
 theme_colors_for_dropdown() | Returns the theme colors as key-value pairs for a dropdown | | array
-replace_theme_colors($new_theme_colors) | Sets all new theme colors, allowing the developer to add more than 'primary', 'secondary', 'white', 'black', etc., and removing any colors that are not explicitly set. | **$new_theme_colors** - array of PuzzleColor objects | null
+replace_theme_colors( $new_theme_colors) | Sets all new theme colors, allowing the developer to add more than 'primary', 'secondary', 'white', 'black', etc., and removing any colors that are not explicitly set. | **$new_theme_colors** - array of PuzzleColor objects | null
 remove_theme_color($id) | Remove a theme color by its slug | **$id** - string | null
 remove_theme_colors($ids) | Remove multiple theme colors by their ids | **ids** - array | null
 keep_theme_colors($ids) | Keeps only white-listed theme colors by their ids | **ids** - array | null
