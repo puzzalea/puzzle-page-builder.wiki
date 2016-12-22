@@ -10,7 +10,7 @@ function puzzle_modify_puzzle_colors($colors) {
 add_action('ppb_modify_colors', 'puzzle_modify_puzzle_colors');
 ```
 
-In this hook, `$colors` is a PuzzleColors object which serves as a container for many PuzzleColor objects, as well as arrays of key/value pairs for text colors and link colors.
+You will apply changes to the `$colors` object.
 
 ## Creating a PuzzleColor
 
@@ -68,6 +68,8 @@ Dark Gray | dark-gray | #444 | light | 50
 Black | black | #000 | light | 60
 
 ## PuzzleColors methods
+
+In the `ppb_modify_colors` hook, `$colors` is a PuzzleColors object which serves as a container for many PuzzleColor objects, as well as arrays of key/value pairs for text colors and link colors.
 
 ### Theme colors
 
