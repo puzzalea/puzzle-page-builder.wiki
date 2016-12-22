@@ -1,5 +1,17 @@
 This plugin uses PuzzleColor objects to set the colors used throughout sections.
 
+To modify the page builder's colors, use the `ppb_modify_colors` hook.
+
+```php
+/* Color modifications */
+function puzzle_modify_puzzle_colors($colors) {
+    // Your color modifications here
+}
+add_action('ppb_modify_colors', 'puzzle_modify_puzzle_colors');
+```
+
+In this hook, `$colors` is a PuzzleColors object which serves as a container for many PuzzleColor objects, as well as arrays of key/value pairs for text colors and link colors.
+
 ## Creating a PuzzleColor
 
 To create a color, initialize a new PuzzleColor object.
@@ -54,20 +66,6 @@ Light Gray | light-gray | #eee | dark | 30
 Medium Gray | medium-gray | #aaa | light | 40
 Dark Gray | dark-gray | #444 | light | 50
 Black | black | #000 | light | 60
-
-## Modifying colors
-
-To modify the page builder's colors, use the `ppb_modify_colors` hook.
-
-```php
-/* Color modifications */
-function puzzle_modify_puzzle_colors($colors) {
-    // Your color modifications here
-}
-add_action('ppb_modify_colors', 'puzzle_modify_puzzle_colors');
-```
-
-In this hook, `$colors` is a PuzzleColors object which serves as a container for many PuzzleColor objects, as well as arrays of key/value pairs for text colors and link colors.
 
 ## PuzzleColors methods
 
@@ -146,7 +144,8 @@ function puzzle_modify_puzzle_colors($colors) {
         'name'              => __('Accent Color'),
         'id'                => 'accent',
         'color'             => '#f00',
-        'text_color_scheme' => 'light'
+        'text_color_scheme' => 'light',
+        'order'             => 11
     ));
     $colors->add_theme_color($accent);
 
