@@ -1,6 +1,6 @@
 This plugin uses PuzzleColor objects to set the colors used throughout sections.
 
-## Creating a color
+## Creating a PuzzleColor
 
 To create a color, initialize a new PuzzleColor object.
 
@@ -31,15 +31,15 @@ Once you have a PuzzleColor object, you can call the following methods on it.
 Method | Description | Params | Returns
 --- | --- | --- | ---
 set_id($new_id) | set a new ID | **$new_id** - string | PuzzleColor object
-id() | | | the ID (string)
+id() | returns the ID | | string
 set_name($new_name) | set a new name | **$new_name** - string | PuzzleColor object
-name() | | | the color name (string)
+name() | returns the color name | | string
 set_color($new_color) | set a new hex color | **$new_color** - string | PuzzleColor object
-color() | | | the hex color (string)
-set_text_color_scheme($new_text_color_scheme) | set a new text color scheme | **$new_text_color_scheme** - string, must be 'light' or 'dark' | PuzzleColor object
-text_color_scheme() | | | the text color scheme (string)
+color() | returns the hex color | | string
+set_text_color_scheme( $new_text_color_scheme) | set a new text color scheme | **$new_text_color_scheme** - string, must be 'light' or 'dark' | PuzzleColor object
+text_color_scheme() | returns the text color scheme | | string
 set_order($new_order) | set a new order value | **$new_order** - integer | PuzzleColor object
-order() | | | the order value (integer)
+order() | returns the order value | | integer
 
 ## Default colors
 
@@ -60,7 +60,59 @@ Black | black | #000 | light | 60
 To modify the page builder's colors, use the `ppb_modify_colors` hook.
 
 ```php
+/* Color modifications */
 function puzzle_modify_puzzle_colors($colors) {
+    // Your color modifications here
+}
+add_action('ppb_modify_colors', 'puzzle_modify_puzzle_colors');
+```
+
+In this hook, `$colors` is a PuzzleColors object which serves as a container for many PuzzleColor objects, as well as arrays of key/value pairs for text colors and link colors.
+
+## PuzzleColors methods
+
+### Theme colors
+
+These methods are for manipulating theme colors.
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+add_theme_color($new_color) | Adds a theme color | **$new_color** - PuzzleColor object | null
+theme_color($id) | Returns a theme color by its ID | | PuzzleColor object
+add_theme_colors($new_colors) | Adds an array of theme colors | **$new_colors** - an array of PuzzleColor objects | null
+theme_colors() | Returns the theme colors | | array of PuzzleColor objects
+theme_colors_for_dropdown() | Returns the theme colors as key-value pairs for a dropdown | | array
+replace_theme_colors($new_theme_colors) | Sets all new theme colors, allowing the developer to add more than 'primary', 'secondary', 'white', 'black', etc., and removing any colors that are not explicitly set. | **$new_theme_colors** - array of PuzzleColor objects | null
+remove_theme_color($id) | Remove a theme color by its slug | **$id** - string | null
+remove_theme_colors($ids) | Remove multiple theme colors by their ids | **ids** - array | null
+keep_theme_colors($ids) | Keeps only white-listed theme colors by their ids | **ids** - array | null
+
+### Text colors
+
+Text colors are stored as an array of key-value pairs. By default, these are:
+
+```php
+array(
+    'headline_dark'     => '#333',
+    'text_dark'         => '#555',
+    'headline_light'    => '#fff',
+    'text_light'        => '#fff'
+);
+```
+
+The developer can only update existing values in this array; they cannot add, change, or remove keys.
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+set_text_color($id, $hex) | set a text color | **$id** - string, **$hex** - string | null
+set_text_colors($new_text_colors) | sets multiple text colors | **$new_text_colors** - array where the keys are the text color IDs and the values are the hex colors | null
+text_colors() | returns the text colors | | array
+
+### Examples
+
+```php
+function puzzle_modify_puzzle_colors($colors) {
+    /* Add a new color */
     $accent = new PuzzleColor(array(
         'name'              => __('Accent Color'),
         'id'                => 'accent',
