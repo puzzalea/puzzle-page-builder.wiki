@@ -25,7 +25,7 @@ foreach (glob(get_stylesheet_directory() . '/theme/sections/*.php') as $filename
 
 Create a file in your "includes/sections/" directory and name it whatever you like (perhaps the section name).
 
-### PuzzleSection properties
+## PuzzleSection properties
 
 PuzzleSection objects have many attributes and methods.
 
@@ -39,7 +39,7 @@ Properties | | |
 `column_fields` | array | PuzzleField objects, needed for admin column fields and front-end markup
 `option_fields` | array | PuzzleField objects for the option fields. Setting this variable is optional. Use if a section needs general options, such as a headline, main content, top and bottom padding, etc.
 
-### Examples
+## PuzzleSection examples
 
 For example, this is how the [One Column](/puzzalea/puzzle-page-builder/wiki/One%2C-Two%2C-and-Three-Column) section is constructed. It uses premade PuzzleFields to construct the column and option sections. The widths of fields are set while constructing the PuzzleSection so they fit nicely in the page builder interface.
 
