@@ -31,7 +31,7 @@ By default, the plugin uses its own template to display sections on the page. Th
 
 - 'plugin_template' - the default setting; the template built into the plugin will be used, which combines the active theme's `header.php` and `footer.php` with the sections
 - 'the_content' - sections will replace the main content of a page, using the theme's templates
-- 'custom' - the developer can set a specific one of their theme's templates, and sections will replace the content (this template can be set in the 'set_custom_template' function)
+- 'custom' - the developer can set a specific one of their theme's templates and add `ppb_get_template_part('sections');` to the template where they want the sections to appear (this template can be set in the 'set_custom_template' function)
 
 If you set `set_display_sections_in` to `'custom'`, **you must set the template in the `set_custom_template` function.** This should be a string of the full path to any theme template, relative to the root directory of your theme.
 
