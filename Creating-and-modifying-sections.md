@@ -11,6 +11,8 @@ add_action('ppb_modify_sections', 'puzzle_modify_puzzle_sections', 10, 2);
 
 `$puzzle_sections` is a PuzzleSections object which contains many PuzzleSection objects, and `$f` is a PuzzleFields object which contains many PuzzleField objects (these are used to generate the fields in a section).
 
+For more on PuzzleField objects, their properties, and their methods, refer to [[Creating and modifying fields]].
+
 ## Creating a PuzzleSection
 
 You can create a PuzzleSection directly inside your hook, but if you are creating multiple sections, this can quickly become long. In this example, we will `include` code from inside the hook.
