@@ -34,7 +34,7 @@ Properties | | |
 `name` | string | the user-friendly name of the section
 `single_name` | string | the user-friendly name of a single column in the section
 `columns_num` | integer | the number of columns. Either set a positive integer to have a fixed number of columns, set to 0 (zero) to have no columns, or set to -1 to allow the user to add unlimited columns (like Features or Accordions).
-`admin_column_width` | integer | the width of the columns in the page builder, in the context of a 12 column grid. This can be set to 3 (1/4 width), 4 (1/3 width), 6 (half width), or 12 (full width). By default, this is set to 12.
+`admin_column_width` | integer | the width of the columns in the page builder, in the context of a 12 column grid. This can be set to 3 (fourth width), 4 (third width), 6 (half width), or 12 (full width). By default, this is set to 12.
 `order` | integer | the order in which this section will appear in the page builder relative to other sections
 `column_fields` | array | PuzzleField objects, needed for admin column fields and front-end markup
 `option_fields` | array | PuzzleField objects for the option fields. Setting this variable is optional. Use if a section needs general options, such as a headline, main content, top and bottom padding, etc.
@@ -120,3 +120,6 @@ $features = new PuzzleSection(array(
 
 $puzzle_sections->add_section($features);
 ```
+
+## Modifying existing PuzzleSection objects
+
