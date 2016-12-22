@@ -27,7 +27,7 @@ function puzzle_modify_settings($settings) {
      * Takes an array of post types.
      * Default is array('page'), the page builder is only available for pages.
      */
-    a
+    $settings->set_page_builder_post_types(array('page'));
     
     /*
      * Alter how sections appear on the page on the frontend.
@@ -116,7 +116,8 @@ function puzzle_modify_puzzle_colors($colors) {
     //     'name'              => __('Accent Color'),
     //     'id'                => 'accent',
     //     'color'             => '#f00',
-    //     'text_color_scheme' => 'light'
+    //     'text_color_scheme' => 'light',
+    //     'order'             => 11
     // ));
     // $colors->add_theme_color($accent);
     
