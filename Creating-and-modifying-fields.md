@@ -77,7 +77,7 @@ $icon = new PuzzleField(array(
 ```
 
 ### Image
-```
+```php
 $image = new PuzzleField(array(
     'name'          => __('Image'),
     'input_type'    => 'image'
@@ -97,7 +97,7 @@ $carousel_speed = new PuzzleField(array(
 ```
 
 ### Select
-```
+```php
 $padding_top = new PuzzleField(array(
     'name'          => __('Top Padding'),
     'id'            => 'padding_top',
@@ -112,7 +112,7 @@ $padding_top = new PuzzleField(array(
 ```
 
 ### Text
-```
+```php
 $headline = new PuzzleField(array(
     'name'          => __('Headline'),
     'input_type'    => 'text',
