@@ -243,6 +243,18 @@ remove_sections($slugs) | remove multiple sections by their slugs | **$slugs** -
 keep_sections($slugs) | keeps only white-listed sections by their slugs | **$slugs** - array, a list of slugs of sections to remove | 
 reset_sections() | removes all sections | | 
 
-## Putting It All Together
+For example, if you want to create all of your own custom sections and just keep a couple from the plugin, add this to your `puzzle_config.php`:
 
-If you want to create 
+```php
+/* Section modifications */
+function puzzle_modify_puzzle_sections($puzzle_sections, $f) {
+    $puzzle_sections->keep_sections(array('one-column', 'two-column'));
+    
+    foreach (glob(get_stylesheet_directory() . '/includes/sections/*.php') as $filename) {
+        include $filename;
+    }
+}
+add_action('ppb_modify_sections', 'puzzle_modify_puzzle_sections', 10, 2);
+```
+
+Then create your custom sections in the `includes/sections` directory in your theme.
