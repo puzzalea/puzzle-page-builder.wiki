@@ -251,6 +251,15 @@ Method | Description | Params | Returns
 set_rows($new_rows) | sets the textarea rows | **$new_rows** - integer | PuzzleField object
 rows() | returns the textarea rows value | | integer
 
+## PuzzleFields methods
+
+In the `ppb_modify_fields` hook, `$f` is a PuzzleFields object which serves as a container for many PuzzleField objects. `$f` is used again in the `ppb_modify_sections` hook so you have access to all the premade fields when you are [creating/modifying sections](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-sections).
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+add_field($new_field) | adds a field | **$new_field** - PuzzleField object | 
+field($id [, $clone = true]) | returns a field by its id. By default this function returns a clone of the field so its properties can be modified on a section by section basis, such as changing the width. Set to `false` if you want to edit the field globally. | | PuzzleField object
+
 ## Examples
 
 ```php
