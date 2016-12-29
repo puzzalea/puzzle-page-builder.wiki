@@ -59,13 +59,13 @@ Puzzle Page Builder comes with these colors by default.
 
 Name | ID | Color | Text Color Scheme | Order
 --- | --- | --- | --- | ---
-Primary Color | primary | #3b54a5 | light | 0
-Secondary Color | secondary | #2cb799 | light | 10
+Primary Color | primary | #3b54a5 ![blue swatch](http://placehold.it/15/3b54a5/fff?text=+) | light | 0
+Secondary Color | secondary | #2cb799 ![sea green swatch](http://placehold.it/15/2cb799/fff?text=+) | light | 10
 White | white | #fff | dark | 20
-Light Gray | light-gray | #eee | dark | 30
-Medium Gray | medium-gray | #aaa | light | 40
-Dark Gray | dark-gray | #444 | light | 50
-Black | black | #000 | light | 60
+Light Gray | light-gray | #eee ![light gray swatch](http://placehold.it/15/eee/fff?text=+) | dark | 30
+Medium Gray | medium-gray | #aaa ![medium gray swatch](http://placehold.it/15/aaa/fff?text=+) | light | 40
+Dark Gray | dark-gray | #444 ![dark gray swatch](http://placehold.it/15/444/fff?text=+) | light | 50
+Black | black | #000 ![black swatch](http://placehold.it/15/000/fff?text=+) | light | 60
 
 ## PuzzleColors methods
 
