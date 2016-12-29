@@ -156,3 +156,17 @@ option_fields() | returns the option fields | | array
 add_option_field( $new_option_field [, $index = false]) | adds an option field to a section | **$new_option_field** - PuzzleField object, **$index** - integer, where to place the the new field in the existing array of fields; if left blank, the field will be added to the end | PuzzleSection object
 remove_option_field( $field_id) | remove an option field by its ID | **$field_id** - string | PuzzleSection object
 remove_option_fields( $field_ids) | remove multiple option fields by their IDs | **$field_ids** - array, a list of strings of IDs of fields to remove | PuzzleSection object
+
+## PuzzleSections methods
+
+In the `ppb_modify_sections` hook, $puzzle_sections is a PuzzleSections object which serves as a container for many PuzzleSection objects.
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+sections() | returns the page builder sections | | array
+add_section($new_section) | add a section | **$new_section** - PuzzleSection object | 
+section($slug) | returns a section by its slug | **$slug** - string | PuzzleSection object
+remove_section($slug) | remove a section by its slug | **$slug** - string | 
+remove_sections($slugs) | remove multiple sections by their slugs | **$slugs** - array, a list of slugs of sections to remove | 
+keep_sections($slugs) | keeps only white-listed sections by their slugs | **$slugs** - array, a list of slugs of sections to remove | 
+reset_sections() | removes all sections | | 
