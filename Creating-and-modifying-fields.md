@@ -250,3 +250,28 @@ Method | Description | Params | Returns
 --- | --- | --- | ---
 set_rows($new_rows) | sets the textarea rows | **$new_rows** - integer | PuzzleField object
 rows() | returns the textarea rows value | | integer
+
+## Examples
+
+```php
+/* Field modifications */
+function puzzle_modify_puzzle_fields($f) {
+    /* Modify fields */
+    $f->field('background_color', false)
+        ->remove_option('black');
+    
+    /* Add new fields */
+    $paragraph_spacing = new PuzzleField(array(
+        'name'          => __('Paragraph Spacing', 'side-projects-club'),
+        'input_type'    => 'select',
+        'options'       => array(
+            'loose'     => 'Loose',
+            'tight'     => 'Tight'
+        ),
+        'width'         => 6
+    ));
+
+    $f->add_field($paragraph_spacing);
+}
+add_action('ppb_modify_fields', 'puzzle_modify_puzzle_fields');
+```
