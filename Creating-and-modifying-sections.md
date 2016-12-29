@@ -25,25 +25,16 @@ foreach (glob(get_stylesheet_directory() . '/includes/sections/*.php') as $filen
 }
 ```
 
-Create a file in your "includes/sections/" directory and name it whatever you like (perhaps the section name).
+Create a file in your "includes/sections/" directory and name it whatever you like (perhaps the section name). In this file, create a new PuzzleSection object, and then add it to the `$puzzle_sections` object so it can be used by the page builder.
 
-## PuzzleSection properties
-
-PuzzleSection objects have many attributes and methods.
-
-Properties | | |
---- | --- | ---
-`name` | string | the user-friendly name of the section
-`single_name` | string | the user-friendly name of a single column in the section
-`columns_num` | integer | the number of columns. Either set a positive integer to have a fixed number of columns, set to 0 (zero) to have no columns, or set to -1 to allow the user to add unlimited columns (like Features or Accordions).
-`admin_column_width` | integer | the width of the columns in the page builder, in the context of a 12 column grid. This can be set to 3 (fourth width), 4 (third width), 6 (half width), or 12 (full width). By default, this is set to 12.
-`order` | integer | the order in which this section will appear in the page builder relative to other sections
-`column_fields` | array | PuzzleField objects, needed for admin column fields and front-end markup
-`option_fields` | array | PuzzleField objects for the option fields. Setting this variable is optional. Use if a section needs general options, such as a headline, main content, top and bottom padding, etc.
+```
+$new_section = new PuzzleSection(array($args));
+$puzzle_sections->add_section($new_section);
+```
 
 ## PuzzleSection examples
 
-For example, this is how the [One Column](/puzzalea/puzzle-page-builder/wiki/One%2C-Two%2C-and-Three-Column) section is constructed. It uses premade PuzzleFields to construct the column and option sections. The widths of fields are set while constructing the PuzzleSection so they fit nicely in the page builder interface.
+This is how the [One Column](/puzzalea/puzzle-page-builder/wiki/One%2C-Two%2C-and-Three-Column) section is constructed. It uses premade PuzzleFields to construct the column and option sections. The widths of fields are set while constructing the PuzzleSection so they fit nicely in the page builder interface.
 
 ```php
 $one_column = new PuzzleSection(array(
@@ -122,6 +113,20 @@ $features = new PuzzleSection(array(
 
 $puzzle_sections->add_section($features);
 ```
+
+## PuzzleSection properties
+
+PuzzleSection objects have many attributes and methods.
+
+Properties | | |
+--- | --- | ---
+`name` | string | the user-friendly name of the section
+`single_name` | string | the user-friendly name of a single column in the section
+`columns_num` | integer | the number of columns. Either set a positive integer to have a fixed number of columns, set to 0 (zero) to have no columns, or set to -1 to allow the user to add unlimited columns (like Features or Accordions).
+`admin_column_width` | integer | the width of the columns in the page builder, in the context of a 12 column grid. This can be set to 3 (fourth width), 4 (third width), 6 (half width), or 12 (full width). By default, this is set to 12.
+`order` | integer | the order in which this section will appear in the page builder relative to other sections
+`column_fields` | array | PuzzleField objects, needed for admin column fields and front-end markup
+`option_fields` | array | PuzzleField objects for the option fields. Setting this variable is optional. Use if a section needs general options, such as a headline, main content, top and bottom padding, etc.
 
 ## Modifying existing PuzzleSection objects
 
