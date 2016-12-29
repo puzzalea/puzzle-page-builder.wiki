@@ -173,6 +173,7 @@ $carousel_speed = new PuzzleField(array(
 ```
 
 ### Select
+
 ```php
 $padding_top = new PuzzleField(array(
     'name'          => __('Top Padding'),
@@ -186,6 +187,22 @@ $padding_top = new PuzzleField(array(
     'selected'      => 'normal'
 ));
 ```
+
+Additional properties and methods for select fields:
+
+Properties | | |
+--- | --- | ---
+`options` | Array | options to be used for the 'select' field. The key should be the option value, and the value should be the human-readable text that will appear for the user in the dropdown.
+`selected` | String | the option key to be preselected for 'select' fields
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+set_options( $new_options) | sets the options to be used for the 'select' field. | **$new_options** - array of key/value pairs where the key is the option value, and the value is the human-readable text that will appear for the user in the dropdown | PuzzleField object
+options() | returns the options | | array
+add_option( $option_key, $option_value [, $index = false]) | adds an option. If $index is specified, the new option will be inserted into that place in the array, else the new option will be added to the end of the options array. | **$option_key** - string, the option's key, how it will be saved to the database; **$option_value** - string, the option's value, how it will be displayed in; **$index** - integer, where to insert the new option, can be omitted | PuzzleField object
+remove_option( $option_key) | remove an option by its key
+set_selected( $new_selected) | sets the option key to be preselected for 'select' fields | **$new_selected** - string | PuzzleField object
+selected() | returns the selected option key | | string
 
 ### Text
 ```php
