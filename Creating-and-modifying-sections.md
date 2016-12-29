@@ -17,15 +17,18 @@ For more on PuzzleField objects, their properties, and their methods, refer to [
 
 You can create a PuzzleSection directly inside your hook, but if you are creating multiple sections, this can quickly become a lot of code. In this example, we will `include` code in other files from inside the hook.
 
-Add this inside your hook, where "/includes/sections/" is a path to a directory of your sections.
+Add this code for your hook, where "/includes/sections/" is a path to a directory of your sections.
 
 ```php
-foreach (glob(get_stylesheet_directory() . '/includes/sections/*.php') as $filename) {
-    include $filename;
+function puzzle_modify_puzzle_sections($puzzle_sections, $f) {
+    foreach (glob(get_stylesheet_directory() . '/includes/sections/*.php') as $filename) {
+        include $filename;
+    }
 }
+add_action('ppb_modify_sections', 'puzzle_modify_puzzle_sections', 10, 2);
 ```
 
-Create a file in your "includes/sections/" directory and name it whatever you like (perhaps the section name). In this file, create a new PuzzleSection object, and then add it to the `$puzzle_sections` object so it can be used by the page builder.
+Create a file in your "includes/sections/" directory and name it whatever you like (perhaps the section name, such as `one-column.php`). In this file, create a new PuzzleSection object, and then add it to the `$puzzle_sections` object so it can be used by the page builder.
 
 ```
 $new_section = new PuzzleSection(array($args));
