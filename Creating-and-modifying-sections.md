@@ -35,7 +35,7 @@ $new_section = new PuzzleSection(array($args));
 $puzzle_sections->add_section($new_section);
 ```
 
-## PuzzleSection examples
+## Examples of Creating PuzzleSection Objects
 
 This is how the [One Column](/puzzalea/puzzle-page-builder/wiki/One%2C-Two%2C-and-Three-Column) section is constructed. It uses premade PuzzleFields to construct the column and option sections. The widths of fields are set while constructing the PuzzleSection so they fit nicely in the page builder interface.
 
@@ -160,6 +160,75 @@ add_option_field( $new_option_field [, $index = false]) | adds an option field t
 remove_option_field( $field_id) | remove an option field by its ID | **$field_id** - string | PuzzleSection object
 remove_option_fields( $field_ids) | remove multiple option fields by their IDs | **$field_ids** - array, a list of strings of IDs of fields to remove | PuzzleSection object
 
+## Examples of Modifying PuzzleSection Objects
+
+In this example, we're going to add a checkbox to the Two Column section for vertically centering columns, and we'll remove the overlay background color on background image option.
+
+```php
+/* Create new field */
+$vertical_center = new PuzzleField(array(
+    'name'          => __('Vertically center columns'),
+    'id'            => 'vertical_center',
+    'input_type'    => 'checkbox'
+));
+
+/* Modify the page builder's existing section */
+$two_column = $puzzle_sections->section('two-column');
+
+$two_column->add_option_field($vertical_center, 6)
+    ->remove_option_field('overlay');
+```
+
+In this example, we'll add a width field to the One Column section, a field for aligning the column in the section, add more fields to the column itself as well as the background color field but add a "none" option, and completely replacing the One Column option fields and column fields. It's recommended that if you are making a lot of modifications to a PuzzleSection that you just replace the option/column fields with the specific fields you want, instead of calling `add_column_field`, `remove_column_field`, etc. multiple times, so it's easier to keep track of the state of your section edits.
+
+```php
+/* Create new fields */
+$width = new PuzzleField(array(
+    'name'          => __('Width'),
+    'input_type'    => 'select',
+    'options'       => array(
+        'full'      => 'Full Width',
+        'medium'    => 'Medium',
+        'narrow'    => 'Narrow'
+    )
+));
+
+$align_items = new PuzzleField(array(
+    'name'          => __('Position Content'),
+    'id'            => 'align_items',
+    'input_type'    => 'select',
+    'options'       => array(
+        'left'      => 'Left',
+        'center'    => 'Center',
+        'right'     => 'Right'
+    ),
+    'selected'      => 'center'
+));
+
+/* Modify the page builder's existing section */
+$one_column = $puzzle_sections->section('one-column')
+    ->set_column_fields(array(
+        $width->set_width(4),
+        $f->field('text_color_scheme')->set_width(4),
+        $f->field('background_color')
+            ->add_option('', 'None', 0)
+            ->set_width(4),
+        $f->field('content')->set_rows(10)
+    ))
+    ->set_option_fields(array(
+        $f->field('headline')->set_width(6),
+        $f->field('id')->set_width(6),
+        $align_items->set_width(3),
+        $f->field('padding_top')->set_width(3),
+        $f->field('padding_bottom')->set_width(3),
+        $f->field('text_color_scheme')->set_width(3),
+        $f->field('background_image')->set_width(6),
+        $f->field('background_color')->set_width(6)
+    ));
+```
+
+Once you override the templates, you can do whatever you like with the values from your new fields (see [[Creating and modifying section templates]]).
+
 ## PuzzleSections methods
 
 In the `ppb_modify_sections` hook, $puzzle_sections is a PuzzleSections object which serves as a container for many PuzzleSection objects.
@@ -173,3 +242,7 @@ remove_section($slug) | remove a section by its slug | **$slug** - string |
 remove_sections($slugs) | remove multiple sections by their slugs | **$slugs** - array, a list of slugs of sections to remove | 
 keep_sections($slugs) | keeps only white-listed sections by their slugs | **$slugs** - array, a list of slugs of sections to remove | 
 reset_sections() | removes all sections | | 
+
+## Putting It All Together
+
+If you want to create 
