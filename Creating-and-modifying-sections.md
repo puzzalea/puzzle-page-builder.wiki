@@ -31,7 +31,7 @@ add_action('ppb_modify_sections', 'puzzle_modify_puzzle_sections', 10, 2);
 Create a file in your "includes/sections/" directory and name it whatever you like (perhaps the section name, such as `one-column.php`). In this file, create a new PuzzleSection object, and then add it to the `$puzzle_sections` object so it can be used by the page builder.
 
 ```
-$new_section = new PuzzleSection(array($args));
+$new_section = new PuzzleSection($args);
 $puzzle_sections->add_section($new_section);
 ```
 
