@@ -31,7 +31,41 @@ This will create a text field labeled "Headline" and add it to the page builder 
 
 ## PuzzleField properties
 
-These properties are used for all field types. For field-type-specific properties and methods
+These properties are used for all field types. For field-type-specific properties and methods, see [PuzzleField Types](#puzzlefield-types).
+
+Properties | | |
+--- | --- | ---
+`name` | String | the user-friendly name of the field
+`id` | String | the ID of the field, alphanumeric characters and underscores only. The ID is how you will access the data later in the post_meta. If left unset, the ID will be the name in snakecase.
+`input_type` | String | the type of field. Default is 'text'. Must be one of the valid [PuzzleField types](#puzzlefield-types).
+`width` | Integer | the width of the field, in the context of a 12 column grid. Usually this is adjusted once you start adding fields to a section, to make them fit nicely in a specific context.
+`tip` | String | the help tip for the field
+`save_as` | String or NULL | how to save the field to the post content (see below for more details)
+`save_as_link_text` | String | another field's ID. The data in the $save_as_link_text field will be used as the text in the anchor tag when saving this field to the post content, if this field's $save_as is set to 'link'. (see below for more details)
+
+The `save_as` property is special; this is how the page builder knows which fields to save to the actual post content so the user's data isn't locked into the post meta (and therefore they would be locked into the Puzzle Page Builder plugin).
+
+The valid values for the `save_as` property are 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'content', 'link', and null. For example, if the user enters 'Welcome to My Site' into a text field, and 'save_as' for this field has been set to 'h2', the following will be saved to the post content:
+
+```html
+<h2>Welcome to My Site</h2>
+```
+
+That way, even if the user deactivates and/or removes the plugin, they will still have their content.
+
+Most of the valid `save_as` values are HTML tags, but there are some unique cases.
+
+'content' means WordPress's 'the_content' filter will be applied to the data. This is suitable for large bodies of text/HTML.
+
+'link' will use the data entered into the field for the href attribute in an anchor tag, and will use the field's name for the link text, or another field's data for the link text if the save_as_link_text attribute is specified.
+
+For example, you might have two fields: 'button_text' and 'link'. If the user enters 'Click Here' into the 'button_text' field and `http://google.com` into the 'link' field, and 'link' has set `save_as` to 'link' and the `save_as` for 'button_text' has been set to 'save_as_link_text', it will generate HTML like this in the post content:
+
+```html
+<a href="http://google.com">Click Here</a>
+```
+
+If `save_as` is left unset or set to null, the field's data will not be saved to the post content. For example, the `padding_top` field is pretty specific to the page builder, and the user will have no use for that data since it does not pertain to their content.
 
 ## PuzzleField Types
 
