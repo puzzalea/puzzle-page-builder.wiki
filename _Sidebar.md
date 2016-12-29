@@ -29,6 +29,12 @@
         1. [Examples of Modifying PuzzleSection Objects](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-sections#examples-of-modifying-puzzlesection-objects)
         1. [PuzzleSections methods](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-sections#puzzlesections-methods)
     1. [[Creating and modifying fields]]
+        1. [Creating a PuzzleField](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-fields#creating-a-puzzlefield)
+        1. [PuzzleField properties](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-fields#puzzlefield-properties)
+        1. [PuzzleField methods](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-fields#puzzlefield-methods)
+        1. [PuzzleField types](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-fields#puzzlefield-types) 
+        1. [PuzzleFields methods](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-fields#puzzlefields-methods)
+        1. [Examples](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-fields#examples)
     1. [[Adding icon fonts]]
     1. [[Creating and modifying section templates]]
     1. [[Helper functions]]
