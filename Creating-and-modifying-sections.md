@@ -15,12 +15,12 @@ For more on PuzzleField objects, their properties, and their methods, refer to [
 
 ## Creating a PuzzleSection
 
-You can create a PuzzleSection directly inside your hook, but if you are creating multiple sections, this can quickly become long. In this example, we will `include` code from inside the hook.
+You can create a PuzzleSection directly inside your hook, but if you are creating multiple sections, this can quickly become a lot of code. In this example, we will `include` code in other files from inside the hook.
 
-Add this inside your hook, where "includes/sections/" is a path to a directory of your sections.
+Add this inside your hook, where "/includes/sections/" is a path to a directory of your sections.
 
 ```php
-foreach (glob(get_stylesheet_directory() . '/theme/sections/*.php') as $filename) {
+foreach (glob(get_stylesheet_directory() . '/includes/sections/*.php') as $filename) {
     include $filename;
 }
 ```
