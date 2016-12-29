@@ -260,6 +260,35 @@ Method | Description | Params | Returns
 add_field($new_field) | adds a field | **$new_field** - PuzzleField object | 
 field($id [, $clone = true]) | returns a field by its id. By default this function returns a clone of the field so its properties can be modified on a section by section basis, such as changing the width. Set to `false` if you want to edit the field globally. | **$id** - string, **$clone** - boolean, defaults to true| PuzzleField object
 
+## Default fields
+
+These are the fields that are built into the plugin that you can access from `$f`.
+
+ID | Type | Description
+--- | --- | ---
+`align_text` | select | Align text. Options are `center`, `left`, and `right`.
+`background_color` | select | Background color. Options are the theme colors. `white` is selected by default.
+`background_image` | image | Background image
+`button_color` | select | Button color. Options are the theme colors.
+`button_link` | text | Button link (e.g. `http://google.com`)
+`button_style` | select | Button style. Options are `solid` or `outline`.
+`button_text` | text | Text for the button
+`content` | editor | Content, usually used as a column field
+`headline_color` | select | Headline color. Options are the theme colors plus `default`/"Default Headline Color" first.
+`headline` | text | Headline, usually an option field (the headline for the entire section)
+`icon` | icon | Icon
+`id` | text | Section slug/id. Used for linking directly to a section.
+`image` | image | Image
+`layout` | select | Layout, used for features and team members. Options are `columns` and `rows`.
+`main_content` | editor | Main content, usually used as an option field (the main content above the columns content)
+`open_link_in_new_tab` | checkbox | Open link in a new tab
+`overlay` | checkbox | Overlay background color on background image
+`padding_bottom` | select | Bottom padding, usually an option field (the bottom padding on the entire section). Options are `large`, `normal`, and `no`/"None", with `normal` preselected.
+`padding_top` | select | Top padding, usually an option field (the top padding on the entire section). Options are `large`, `normal`, and `no`/"None", with `normal` preselected.
+`subhead` | text | Subhead, usually a column field
+`tagline` | text | Tagline
+`text_color_scheme` | select | Text color scheme. Options are `dark` and `light`.
+
 ## Examples
 
 ```php
