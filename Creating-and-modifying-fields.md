@@ -76,7 +76,7 @@ Method | Description | Params | Returns
 set_name($new_name) | set a new name | **$new_name** - string | PuzzleField object
 name() | returns the color name | | string
 set_id($new_id) | set a new ID | **$new_id** - string | PuzzleField object
-id() | returns the ID | | string
+id() | returns the ID. If `id` is not set, the ID will be the name in snakecase. | | string
 set_input_type( $new_input_type) | set the type of field | **$new_input_type** - string | PuzzleField object
 input_type() | returns the input type | | string
 set_width($new_width) | set the width of the field in the page builder, in the context of a 12 column grid | **$new_width** - integer, must be 2 (1/6th width), 3 (1/4th width), 4 (1/3rd width), 6 (1/2 width), or 12 (full width) | PuzzleField object
