@@ -138,6 +138,8 @@ $content = new PuzzleField(array(
 ));
 ```
 
+The additional properties and methods for editor fields are the same as the ones for [textarea fields](#textarea).
+
 ### Icon
 
 Prompts the user to choose an icon from the icon library.
@@ -216,7 +218,7 @@ $headline = new PuzzleField(array(
 ));
 ```
 
-Additional properties and methods for select fields:
+Additional properties and methods for text fields:
 
 Properties | | |
 --- | --- | ---
@@ -228,6 +230,7 @@ set_placeholder( $new_placeholder) | sets the placeholder text | **$new_placehol
 placeholder() | returns the placeholder text | | string
 
 ### Textarea
+
 ```php
 $content = new PuzzleField(array(
     'name'          => __('Content'),
@@ -236,3 +239,14 @@ $content = new PuzzleField(array(
     'save_as'       => 'content'
 ));
 ```
+
+Additional properties and methods for textarea fields:
+
+Properties | | |
+--- | --- | ---
+`rows` | Integer | the rows (height) for the textarea in the admin interface
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+set_rows($new_rows) | sets the textarea rows | **$new_rows** - integer | PuzzleField object
+rows() | returns the textarea rows value | | integer
