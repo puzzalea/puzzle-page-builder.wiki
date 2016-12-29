@@ -1,0 +1,3 @@
+![Icon library popup](https://s3-us-west-2.amazonaws.com/puzzle-page-builder-wiki/features-icon-library.jpg)
+
+Puzzle Page Builder's icon library allows users to search for and choose icons for their content in an easy to use interface. By default the only section with icons is the [[Features]] section, and the plugin comes with the full [Font Awesome](http://fontawesome.io/) and the [Elegant Icon Font](https://www.elegantthemes.com/blog/resources/elegant-icon-font) libraries.
