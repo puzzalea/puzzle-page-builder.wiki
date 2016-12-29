@@ -137,9 +137,9 @@ Method | Description | Params | Returns
 set_name($new_name) | set a new name | **$new_name** - string | PuzzleSection object
 name() | returns the section name | | string
 slug() | returns a CSS-friendly slug of the section name | | string
-set_single_name($new_single_name) | set a new name of a single column in the section | **$new_single_name** - string | PuzzleSection object
+set_single_name( $new_single_name) | set a new name of a single column in the section | **$new_single_name** - string | PuzzleSection object
 single_name() | returns the name of a single column in the section | | string
-set_columns_num($new_columns_num) | set the number of available columns in the page builder | **$new_columns_num** - integer, set to `-1` to allow to user to add unlimited columns | PuzzleSection object
+set_columns_num( $new_columns_num) | set the number of available columns in the page builder | **$new_columns_num** - integer, set to `-1` to allow to user to add unlimited columns | PuzzleSection object
 columns_num() | returns the number of columns | | integer
 set_admin_column_width( $new_admin_column_width) | set the width of the columns in the page builder, in the context of a 12 column grid | **$new_admin_column_width** - integer, must be 3 (1/4th width), 4 (1/3rd width), 6 (1/2 width), or 12 (full width, the default) | PuzzleSection object
 admin_column_width() | returns the width of the columns in the page builder | | integer
