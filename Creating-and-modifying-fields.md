@@ -29,40 +29,40 @@ $f->add_field($headline);
 
 This will create a text field labeled "Headline" and add it to the page builder fields.
 
-### PuzzleField properties
+## PuzzleField properties
 
-### Valid field types
+These properties are used for all field types. For field-type-specific properties and methods
+
+## PuzzleField Types
 
 Not all HTML input types are supported by Puzzle Page Builder, and not all input types are necessarily HTML input types.
 
-- checkbox
-- color
-  - generates a color picker field
-- editor
-  - generates a textarea with a button to open the WordPress Editor
-- icon
-  - prompts the user to choose an icon from the icon library
-- image
-  - generates an image thumbnail with buttons to select/remove the image
-- number
-- select
-- text
-- textarea
+Valid field types are:
 
-## PuzzleField Examples
+- [checkbox](#checkbox)
+- [color](#color)
+- [editor](#editor)
+- [icon](#icon)
+- [image](#image)
+- [number](#number)
+- [select](#select)
+- [text](#text)
+- [textarea](#textarea)
 
 ### Checkbox
+
 ```php
 $overlay = new PuzzleField(array(
     'name'          => __('Overlay background color on background image'),
     'id'            => 'overlay',
     'input_type'    => 'checkbox'
 ));
-
-$f->add_field($overlay);
 ```
 
 ### Color
+
+Generates a color picker field.
+
 ```php
 $background_color = new PuzzleField(array(
     'name'          => __('Background Color'),
@@ -71,6 +71,9 @@ $background_color = new PuzzleField(array(
 ```
 
 ### Editor
+
+Generates a textarea with a button to open the WordPress Editor.
+
 ```php
 $content = new PuzzleField(array(
     'name'          => __('Content'),
@@ -81,6 +84,9 @@ $content = new PuzzleField(array(
 ```
 
 ### Icon
+
+Prompts the user to choose an icon from the icon library.
+
 ```php
 $icon = new PuzzleField(array(
     'name'          => __('Icon'),
@@ -89,6 +95,9 @@ $icon = new PuzzleField(array(
 ```
 
 ### Image
+
+Generates an image thumbnail with buttons to select/remove the image.
+
 ```php
 $image = new PuzzleField(array(
     'name'          => __('Image'),
