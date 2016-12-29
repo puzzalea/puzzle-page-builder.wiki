@@ -17,7 +17,19 @@ This hook is executed before `ppb_modify_sections`, so any modifications you mak
 
 You can create new fields directly in the hook, or create them in separate files and include them inside the hook if you would like to organize that way.
 
-Fields have many different properties depending on what type of field they are.
+Fields have many different properties depending on what type of field they are. The only property that you must set is the name of the field. Here is a simple example:
+
+```php
+$headline = new PuzzleField(array(
+    'name'      => __('Headline')
+));
+
+$f->add_field($headline);
+```
+
+This will create a text field labeled "Headline" and add it to the page builder fields.
+
+### PuzzleField properties
 
 ### Valid field types
 
