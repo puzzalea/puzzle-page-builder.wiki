@@ -145,14 +145,14 @@ set_admin_column_width( $new_admin_column_width) | set the width of the columns 
 admin_column_width() | returns the width of the columns in the page builder | | integer
 set_order($new_order) | set the order in which this section will appear in the page builder relative to other sections | **$new_order** - integer | PuzzleSection object
 order() | returns the order value | | integer
-set_column_fields($new_column_fields) | set the fields to use in the section's columns | **$new_column_fields** - an array of PuzzleField objects | PuzzleSection object
+set_column_fields( $new_column_fields) | set the fields to use in the section's columns | **$new_column_fields** - an array of PuzzleField objects | PuzzleSection object
 column_fields() | returns the column fields | | array
 column_field($id) | return a column field by its ID | | PuzzleField object
 add_column_field( $new_column_field [, $index = false]) | adds a column field to a section | **$new_column_field** - PuzzleField object, **$index** - integer, where to place the the new field in the existing array of fields; if left blank, the field will be added to the end | PuzzleSection object
-remove_column_field($field_id) | remove a column field by its ID | **$field_id** - string | PuzzleSection object
-remove_column_fields($field_ids) | remove multiple column fields by their IDs | **$field_ids** - array, a list of strings of IDs of fields to remove | PuzzleSection object
-set_option_fields($new_option_fields) | set the fields to use for general section options | **$new_option_fields** - an array of PuzzleField objects | PuzzleSection object
+remove_column_field( $field_id) | remove a column field by its ID | **$field_id** - string | PuzzleSection object
+remove_column_fields( $field_ids) | remove multiple column fields by their IDs | **$field_ids** - array, a list of strings of IDs of fields to remove | PuzzleSection object
+set_option_fields( $new_option_fields) | set the fields to use for general section options | **$new_option_fields** - an array of PuzzleField objects | PuzzleSection object
 option_fields() | returns the option fields | | array
 add_option_field( $new_option_field [, $index = false]) | adds an option field to a section | **$new_option_field** - PuzzleField object, **$index** - integer, where to place the the new field in the existing array of fields; if left blank, the field will be added to the end | PuzzleSection object
-remove_option_field($field_id) | remove an option field by its ID | **$field_id** - string | PuzzleSection object
-remove_option_fields($field_ids) | remove multiple option fields by their IDs | **$field_ids** - array, a list of strings of IDs of fields to remove | PuzzleSection object
+remove_option_field( $field_id) | remove an option field by its ID | **$field_id** - string | PuzzleSection object
+remove_option_fields( $field_ids) | remove multiple option fields by their IDs | **$field_ids** - array, a list of strings of IDs of fields to remove | PuzzleSection object
