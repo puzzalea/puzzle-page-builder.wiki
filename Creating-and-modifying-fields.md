@@ -40,7 +40,7 @@ Properties | | |
 `input_type` | String | the type of field. Default is 'text'. Must be one of the valid [PuzzleField types](#puzzlefield-types).
 `width` | Integer | the width of the field, in the context of a 12 column grid. Usually this is adjusted once you start adding fields to a section, to make them fit nicely in a specific context.
 `tip` | String | the help tip for the field
-`save_as` | String or NULL | how to save the field to the post content (see below for more details)
+`save_as` | String | how to save the field to the post content (see below for more details)
 `save_as_link_text` | String | another field's ID. The data in the $save_as_link_text field will be used as the text in the anchor tag when saving this field to the post content, if this field's $save_as is set to 'link'. (see below for more details)
 
 The `save_as` property is special; this is how the page builder knows which fields to save to the actual post content so the user's data isn't locked into the post meta (and therefore they would be locked into the Puzzle Page Builder plugin).
