@@ -172,6 +172,8 @@ $carousel_speed = new PuzzleField(array(
 ));
 ```
 
+The additional properties and methods for number fields are the same as the ones for [text fields](#text).
+
 ### Select
 
 ```php
@@ -205,6 +207,7 @@ set_selected( $new_selected) | sets the option key to be preselected for 'select
 selected() | returns the selected option key | | string
 
 ### Text
+
 ```php
 $headline = new PuzzleField(array(
     'name'          => __('Headline'),
@@ -212,6 +215,17 @@ $headline = new PuzzleField(array(
     'save_as'       => 'h2'
 ));
 ```
+
+Additional properties and methods for select fields:
+
+Properties | | |
+--- | --- | ---
+`placeholder` | String | the placeholder text for the field in the admin interface
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+set_placeholder( $new_placeholder) | sets the placeholder text | **$new_placeholder** - string | PuzzleField object
+placeholder() | returns the placeholder text | | string
 
 ### Textarea
 ```php
