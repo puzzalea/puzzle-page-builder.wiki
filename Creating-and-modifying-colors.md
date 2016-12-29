@@ -135,7 +135,7 @@ link_colors() | returns the link colors | | array
 function puzzle_modify_puzzle_colors($colors) {
     /* Edit existing theme colors */
     $colors->theme_color('primary')->set_color('#f6a4cd')
-        ->set_name('Pink')
+        ->set_name(__('Pink'))
         ->set_text_color_scheme('dark');
 
     /* Remove existing theme colors */
@@ -154,7 +154,7 @@ function puzzle_modify_puzzle_colors($colors) {
     /* Replace theme colors */
 
     $blue = new PuzzleColor(array(
-        'name'              => 'Blue',
+        'name'              => __('Blue'),
         'id'                => 'blue',
         'color'             => '#6e90ca',
         'text_color_scheme' => 'light',
@@ -162,7 +162,7 @@ function puzzle_modify_puzzle_colors($colors) {
     ));
     
     $orange = new PuzzleColor(array(
-        'name'              => 'Orange',
+        'name'              => __('Orange'),
         'id'                => 'orange',
         'color'             => '#f2af56',
         'text_color_scheme' => 'light',
@@ -170,7 +170,7 @@ function puzzle_modify_puzzle_colors($colors) {
     ));
     
     $light_blue = new PuzzleColor(array(
-        'name'              => 'Light Blue',
+        'name'              => __('Light Blue'),
         'id'                => 'light-blue',
         'color'             => '#e5edf9',
         'text_color_scheme' => 'dark',
