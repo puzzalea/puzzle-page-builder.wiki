@@ -119,7 +119,7 @@ $puzzle_sections->add_section($features);
 
 ## PuzzleSection properties
 
-PuzzleSection objects have many attributes and methods.
+PuzzleSection objects have many attributes and methods. You can set these properties in the array of arguments when you construct a new PuzzleSection object.
 
 Properties | | |
 --- | --- | ---
@@ -179,7 +179,7 @@ $two_column->add_option_field($vertical_center, 6)
     ->remove_option_field('overlay');
 ```
 
-In this example, we'll add a width field to the One Column section, a field for aligning the column in the section, add more fields to the column itself as well as the background color field but add a "none" option, and completely replacing the One Column option fields and column fields. It's recommended that if you are making a lot of modifications to a PuzzleSection that you just replace the option/column fields with the specific fields you want, instead of calling `add_column_field`, `remove_column_field`, etc. multiple times, so it's easier to keep track of the state of your section edits.
+In this example, we'll add a width field to the One Column section, add more fields to the column itself including a background color field but add a "none" option, and completely replace the One Column option fields and column fields. It's recommended that if you are making a lot of modifications to a PuzzleSection that you just replace the option/column fields with the specific fields you want, instead of calling `add_column_field`, `remove_column_field`, etc. multiple times, so it's easier to keep track of the state of your section edits.
 
 ```php
 /* Create new fields */
@@ -231,7 +231,7 @@ Once you override the templates, you can do whatever you like with the values fr
 
 ## PuzzleSections methods
 
-In the `ppb_modify_sections` hook, $puzzle_sections is a PuzzleSections object which serves as a container for many PuzzleSection objects.
+In the `ppb_modify_sections` hook, `$puzzle_sections` is a PuzzleSections object which serves as a container for many PuzzleSection objects.
 
 Method | Description | Params | Returns
 --- | --- | --- | ---
