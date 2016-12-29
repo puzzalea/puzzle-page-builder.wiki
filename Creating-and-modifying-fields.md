@@ -258,7 +258,7 @@ In the `ppb_modify_fields` hook, `$f` is a PuzzleFields object which serves as a
 Method | Description | Params | Returns
 --- | --- | --- | ---
 add_field($new_field) | adds a field | **$new_field** - PuzzleField object | 
-field($id [, $clone = true]) | returns a field by its id. By default this function returns a clone of the field so its properties can be modified on a section by section basis, such as changing the width. Set to `false` if you want to edit the field globally. | | PuzzleField object
+field($id [, $clone = true]) | returns a field by its id. By default this function returns a clone of the field so its properties can be modified on a section by section basis, such as changing the width. Set to `false` if you want to edit the field globally. | **$id** - string, **$clone** - boolean, defaults to true| PuzzleField object
 
 ## Examples
 
