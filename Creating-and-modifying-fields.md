@@ -67,7 +67,28 @@ For example, you might have two fields: 'button_text' and 'link'. If the user en
 
 If `save_as` is left unset or set to null, the field's data will not be saved to the post content. For example, the `padding_top` field is pretty specific to the page builder, and the user will have no use for that data since it does not pertain to their content.
 
-## PuzzleField Types
+## PuzzleField methods
+
+Once you have a PuzzleField object, you can call the following methods on it.
+
+Method | Description | Params | Returns
+--- | --- | --- | ---
+set_name($new_name) | set a new name | **$new_name** - string | PuzzleField object
+name() | returns the color name | | string
+set_id($new_id) | set a new ID | **$new_id** - string | PuzzleField object
+id() | returns the ID | | string
+set_input_type( $new_input_type) | set the type of field | **$new_input_type** - string | PuzzleField object
+input_type() | returns the input type | | string
+set_width($new_width) | set the width of the field in the page builder, in the context of a 12 column grid | **$new_width** - integer, must be 2 (1/6th width), 3 (1/4th width), 4 (1/3rd width), 6 (1/2 width), or 12 (full width) | PuzzleField object
+width() | returns the width | | string
+set_tip($new_tip) | sets the help tip for the field | **$new_tip** - string | PuzzleField object
+tip() | returns the help tip | | string
+set_save_as( $new_save_as) | sets how to save the field to the post content | **$new_save_as** - string, must be 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'p', 'content', 'link', or null | PuzzleField object
+save_as() | returns how to save the field to the post content | | string
+set_save_as_link_text( $new_save_as_link_text) | set as another field's ID. The data in the `save_as_link_text` field will be used as the text in the anchor tag when saving this field to the post content, if this field's `save_as` is set to 'link'. | **$new_save_as_link_text** - string | PuzzleField object
+save_as_link_text() | returns the save_as_link_text field ID | | string
+
+## PuzzleField types
 
 Not all HTML input types are supported by Puzzle Page Builder, and not all input types are necessarily HTML input types.
 
