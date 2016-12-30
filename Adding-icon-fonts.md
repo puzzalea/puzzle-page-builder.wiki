@@ -71,10 +71,10 @@ In the `ppb_modify_icon_libraries` hook, `$libraries` is a PuzzleIconLibraries o
 Method | Description | Params | Returns
 --- | --- | --- | ---
 `libraries()` | Returns the icon libraries | | array
-`add_library($new_library)` | Adds an icon library | **$new_library** - PuzzleIconLibrary object | 
+`add_library( $new_library)` | Adds an icon library | **$new_library** - PuzzleIconLibrary object | 
 `library($slug)` | Returns an icon library by its slug, which is the the name downcased with spaces replaced with dashes (e.g. Font Awesome is 'font-awesome', Elegant Icons is 'elegant-icons') | **$slug** - string | PuzzleIconLibrary object
-`remove_library($slug)` | Remove an icon library by its slug | **$slug** - string |
-`remove_libraries($slugs)` | Remove multiple icon libraries by their slugs | **$slugs** - array | 
-`set_default_icon($new_icon)` | Sets the default icon to be used in the page builder. This needs to be the full string of classes to display the icon. By default this is 'ei ei-star-alt' (a star outline from Elegant Icons). | **$new_icon** - string | 
+`remove_library( $slug)` | Remove an icon library by its slug | **$slug** - string |
+`remove_libraries( $slugs)` | Remove multiple icon libraries by their slugs | **$slugs** - array | 
+`set_default_icon( $new_icon)` | Sets the default icon to be used in the page builder. This needs to be the full string of classes to display the icon. By default this is 'ei ei-star-alt' (a star outline from Elegant Icons). | **$new_icon** - string | 
 `default_icon()` | Returns the default icon | | string
-`set_choice_none($boolean)` | Set if a "no icon" choice is available in the icon library. By default this is false (users must choose an icon). | **$boolean** - boolean | 
+`set_choice_none( $boolean)` | Set if a "no icon" choice is available in the icon library. By default this is false (users must choose an icon). | **$boolean** - boolean | 
