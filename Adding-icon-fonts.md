@@ -50,6 +50,8 @@ $libraries->add_library($font_awesome);
 
 That's all you need to add your own icons to Puzzle Page Builder.
 
+When a user selects and saves your icon, the information that is saved is a string of the full class name (e.g. 'fa fa-gavel').
+
 ## PuzzleIconLibrary properties
 
 You can set these properties in the array of arguments when you construct a new PuzzleIconLibrary object.
@@ -79,3 +81,35 @@ Method | Description | Params | Returns
 `default_icon()` | Returns the default icon | | string
 `set_choice_none( $boolean)` | Set if a "no icon" choice is available in the icon library. By default this is false (users must choose an icon). | **$boolean** - boolean | 
 `has_choice_none()` | Returns if the "no icon" choice is available | | boolean
+
+## Examples
+
+```php
+/*
+ * Icon library modifications
+ * This will only take effect if the icon library is active.
+ */
+function puzzle_modify_puzzle_icon_libraries($libraries) {
+    /* Remove libraries by their slugs */
+    $libraries->remove_library('font-awesome');
+    $libraries->remove_libraries(array('font-awesome', 'elegant-icons'));
+
+    /*
+     * Set default icon in page builder
+     * Default is 'ei ei-star-alt'
+     */
+    $libraries->set_default_icon('ei ei-star-alt');
+
+    /*
+     * Add a "no icon" choice to Icon Library
+     * Default is false, users do not have a "no icon" choice
+     */
+    $libraries->set_choice_none(false);
+    
+    /* Add new libraries */
+    foreach (glob(get_stylesheet_directory() . '/includes/icon_libraries/*.php') as $filename) {
+        include $filename;
+    }
+}
+add_action('ppb_modify_icon_libraries', 'puzzle_modify_puzzle_icon_libraries');
+```
