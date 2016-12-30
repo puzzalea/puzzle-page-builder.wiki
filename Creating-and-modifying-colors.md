@@ -28,6 +28,8 @@ $primary = new PuzzleColor(array(
 
 ## PuzzleColor properties
 
+You can set these properties in the array of arguments when you construct a new PuzzleColor object.
+
 Properties | | |
 --- | --- | ---
 `id` | String | the slug of the color. This is what will be saved to the database when a user selects the color.
