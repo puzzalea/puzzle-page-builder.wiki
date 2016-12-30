@@ -171,7 +171,7 @@ add_action('ppb_modify_icon_libraries', 'puzzle_modify_puzzle_icon_libraries');
 function puzzle_modify_puzzle_fields($f) {
     /* Add field modifications here */
     // $f->field('background_color', false)
-    //     ->remove_option('gray');
+    //     ->remove_option('black');
     
     /* Add new fields */
     // foreach (glob(get_stylesheet_directory() . '/theme/fields/*.php') as $filename) {
