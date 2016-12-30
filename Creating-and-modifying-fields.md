@@ -142,7 +142,7 @@ The additional properties and methods for editor fields are the same as the ones
 
 ### Icon
 
-Prompts the user to choose an icon from the icon library.
+Prompts the user to choose an icon from the icon library. The data that is saved for this field is the full class string, such as 'fa fa-paper' for the paper icon from Font Awesome.
 
 ```php
 $icon = new PuzzleField(array(
@@ -153,7 +153,7 @@ $icon = new PuzzleField(array(
 
 ### Image
 
-Generates an image thumbnail with buttons to select/remove the image.
+Generates an image thumbnail with buttons to select/remove the image. The data that is saved for this field is the attachment ID.
 
 ```php
 $image = new PuzzleField(array(
