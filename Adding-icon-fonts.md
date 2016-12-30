@@ -78,3 +78,4 @@ Method | Description | Params | Returns
 `set_default_icon( $new_icon)` | Sets the default icon to be used in the page builder. This needs to be the full string of classes to display the icon. By default this is 'ei ei-star-alt' (a star outline from Elegant Icons). | **$new_icon** - string | 
 `default_icon()` | Returns the default icon | | string
 `set_choice_none( $boolean)` | Set if a "no icon" choice is available in the icon library. By default this is false (users must choose an icon). | **$boolean** - boolean | 
+`has_choice_none()` | Returns if the "no icon" choice is available | | boolean
