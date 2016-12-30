@@ -30,7 +30,7 @@ You are not held to this template structure; if you would like to create your ow
 $page_sections = (new PuzzlePageBuilder)->sections_data();
 ```
 
-## View helpers
+## Formatting and templating helpers
 
 There are several helper functions to make formatting and templating easier.
 
@@ -38,7 +38,22 @@ There are several helper functions to make formatting and templating easier.
 
 Function | Description | Params | Returns
 --- | --- | --- | ---
-ppb_hex2rgb( $hex [, $return_array = false]) | Converts a hex value to rgb | **$hex** - string, hex color, e.g. '#abc123', **$return_array** - whether or not to return an array of the rgb values, false by default (returns a string, e.g. '171, 193, 35', not an array) | string (or array)
-ppb_humanize( $string) | Makes a string more human-readable by removing special characters and adding spaces | **$string** - string | string
-ppb_parameterize( $string [, $sep = '-']) | Removes special characters and replaces spaces with dashes. | **$string** - string to convert, **$sep** - string, separator, a dash by default | string
+`ppb_hex2rgb( $hex [, $return_array = false])` | Converts a hex value to rgb | **$hex** - string, hex color, e.g. '#abc123', **$return_array** - whether or not to return an array of the rgb values, false by default (returns a string, e.g. '171, 193, 35', not an array) | string (or array)
+`ppb_humanize( $string)` | Makes a string more human-readable by removing special characters and adding spaces | **$string** - string | string
+`ppb_parameterize( $string [, $sep = '-'])` | Removes special characters and replaces spaces with dashes. | **$string** - string to convert, **$sep** - string, separator, a dash by default | string
 
+### Template logic helpers
+
+Function | Description | Params | Returns
+--- | --- | --- | ---
+`ppb_locate_template( $template_name)` | Locates a template part. A theme's templates take precedence over the plugin's templates. If neither template can be found, nothing will load. | **$template_name** - string | string
+`ppb_get_template_part( $template_name)` | Loads a template part. A theme's templates take precedence over the plugin's templates. If neither template can be found, nothing will load. | **$template_name** - string | 
+
+### View helpers
+
+Function | Description | Params | Returns
+--- | --- | --- | ---
+`ppb_section_classes( $page_section)` | Determines classes for a section, including a class for the section type, background color class, and top and bottom padding classes | **$page_section** - array of data pertaining to the section | string
+`ppb_section_id( $s, $page_section)` | Determines the ID for a section. If the user did not set the section ID/slug, the ID will be the headline lowercase with words separated by dashes (symbols will be deleted). If neither the section ID nor the headline are set, the section slug will be "section-n" where "n" is the place that the section is in on the page (e.g. the 4th section on the page will be "section-4"). | **$s** - integer, the section number we are on; $page_section - array of data pertaining to the section | string
+`ppb_col_classes( $total [, $args = array()])` | Generates width classes for an item using the built-in grid. | **$total** - integer, the total number of items; **$args** - array, arguments for customizing the width classes: `'prefix'` - string, the grid class prefix, defaults to 'pz-', `'min'` - integer, the minimum number of items per row, defaults to 3, `'max'` - integer, the maximum number of items per row, defaults to 4, MUST be greater than $min or results will be strange, `'size1'` - string, what size to make the first resize, defaults to 'md', `'size2'` - string, what size to make the final resize, defaults to 'lg' | string of grid classes
+`ppb_format_content( $content)` | Sanitizes content, then formats content by applying the usual WordPress formatting (automatic paragraphs, etc.) | **$content** - string, the content to format | string
