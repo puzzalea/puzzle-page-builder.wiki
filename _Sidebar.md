@@ -41,4 +41,4 @@
         1. [PuzzleIconLibraries methods](https://github.com/puzzalea/puzzle-page-builder/wiki/Adding-icon-fonts#puzzleiconlibraries-methods)
         1. [Examples](https://github.com/puzzalea/puzzle-page-builder/wiki/Adding-icon-fonts#examples)
     1. [[Creating and modifying section templates]]
-    1. [[Helper functions]]
+        1. [Formatting and templating helpers](https://github.com/puzzalea/puzzle-page-builder/wiki/Creating-and-modifying-section-templates#formatting-and-templating-helpers)
